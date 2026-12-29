@@ -45,6 +45,6 @@ body{font-variant-numeric:lining-nums}
 
 /* shoal: many fish in the water, crayfish along the bottom */
 .hero .ln{width:var(--w)}
-@media(min-width:900px){.hero .ln{width:calc(var(--w)*.5)}}
+@media(min-width:900px){.hero .ln{width:calc(var(--w)*.42)}}
 @media(prefers-reduced-motion:no-preference){.hero .ln{animation:swim var(--d) ease-in-out calc(var(--s)*-1s) infinite alternate}}
-@keyframes swim{from{translate:-5px 1px}to{translate:6px -2px}}
+@keyframes swim{from{translate:-9px 2px}to{translate:10px -3px}}
