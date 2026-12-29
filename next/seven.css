@@ -53,3 +53,14 @@ footer{background:var(--navy);color:#fff}.fin{font:400 2rem/1.35 Gar,TCSerif,ser
 .strips .mo{animation:pop .5s cubic-bezier(.2,.7,.2,1) .75s backwards}
 @keyframes pop{from{opacity:0;transform:scale(.96)}}}
 @media(min-width:900px){.key ul{grid-template-columns:repeat(5,1fr);gap:2.5rem 2rem}}
+
+/* marks: small, one colour, no frame */
+.strips .mo{width:56%;max-width:3rem}
+.strips li[style*="corn"],.strips li[style*="lettuce"],.strips li[style*="chard"]{color:var(--navy)}
+.key ul{grid-template-columns:repeat(5,1fr);gap:1.75rem .5rem;max-width:44rem}
+.key li{color:var(--navy)}.key li .mo{width:2.75rem;height:2.75rem;margin:0 auto}.key b{font-size:.75rem;line-height:1.35;margin-top:.5rem;font-weight:400}
+.tag .mo{width:1.625rem;height:1.625rem}
+.ponds li i{color:var(--navy)}.ponds li i .mo{width:2.25rem;height:2.25rem}
+.box>.mo{width:13rem;height:13rem;right:-4.5rem;top:-3.5rem;opacity:.16}
+@media(min-width:900px){.key ul{grid-template-columns:repeat(10,1fr);gap:1rem;max-width:64rem}}
+@media(prefers-reduced-motion:no-preference){.js .key.in .mk{transition-delay:calc(var(--i)*60ms)}}
