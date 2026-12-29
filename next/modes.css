@@ -1,0 +1,56 @@
+/* option bar */
+.opt{display:flex;justify-content:center;align-items:center;gap:1.125rem;padding:.25rem .5rem;font:500 .8125rem/1 TCSans,system-ui,sans-serif;background:rgba(127,127,127,.14)}
+.opt a{padding:.625rem .125rem;opacity:.6;border-bottom:1.5px solid transparent}.opt a.on{opacity:1;border-bottom-color:currentColor}.opt i{width:1px;height:1rem;background:currentColor;opacity:.35}
+.v-market .opt{background:#0e1747;color:#fff4dc}.v-lab .opt{color:var(--ink)}
+/* standard (static): nothing moves */
+html[data-motion="0"] *,html[data-motion="0"] *::before,html[data-motion="0"] *::after{animation:none!important;transition:none!important}
+html[data-motion="0"] .key .mk{opacity:1!important;transform:none!important}
+
+/* ---------- Seven: dark */
+html[data-mode="dark"] .v-seven{--navy:#f1ede4;--paper:#0d1233;--violet:#c7b2ee;background:#0d1233}
+html[data-mode="dark"] .v-seven :is(.btn,.buy){color:#0d1233}html[data-mode="dark"] .v-seven .box .btn{color:#45257a}
+html[data-mode="dark"] .v-seven footer{background:#070a22;color:#f1ede4}
+html[data-mode="dark"] .v-seven .season li:is([style*="corn"],[style*="lettuce"],[style*="chard"]) .tag{color:#141f5e}
+html[data-mode="dark"] .v-seven .hero .sold{color:#f28dbb}html[data-mode="dark"] .v-seven .big b{color:#f06fab}html[data-mode="dark"] .v-seven .nd{color:#6fd0a0}
+html[data-mode="dark"] .v-seven :is(.ev,.buyers){border-color:rgba(255,255,255,.18)}html[data-mode="dark"] .v-seven .ponds li a{background:#131a45}
+/* ---------- Booklet: dark */
+html[data-mode="dark"] .v-booklet{--cream:#0f1830;--ivory:#16213f;--blue:#a9bdf5;--ink:#ece6d8;--soft:#aaa696;--red:#f39484;--line:#2c3857}
+html[data-mode="dark"] .v-booklet :is(.btn,.box ol li::before,.ponds ol li::before){color:#0f1830}
+html[data-mode="dark"] .v-booklet footer{background:#090f22;color:#ece6d8}
+/* ---------- Market: light */
+html[data-mode="light"] .v-market{background:var(--cream)}
+html[data-mode="light"] .v-market :is(.top,.hero){background:var(--cream);color:var(--navy)}html[data-mode="light"] .v-market .opt{background:#f5e6c4;color:var(--navy)}
+html[data-mode="light"] .v-market .hero .btn{border-color:var(--navy)}html[data-mode="light"] .v-market .hero .script{color:#e0358a}html[data-mode="light"] .v-market .sold{color:#b3125f}
+html[data-mode="light"] .v-market .brand img{box-shadow:none}
+html[data-mode="light"] .v-market .ponds{background:#dfe8ff;color:var(--navy)}html[data-mode="light"] .v-market .ponds li a{background:#fff}
+html[data-mode="light"] .v-market .ponds b{color:#d6337f}html[data-mode="light"] .v-market .ponds :is(.script,li span){color:var(--navy)}
+html[data-mode="light"] .v-market .wave:has(+ .ponds) path{fill:#dfe8ff}
+/* ---------- Soil lab: light */
+html[data-mode="light"] .v-lab{--bg:#f3f1e7;--panel:#e5e6d5;--ink:#14231b;--soft:#51604e;--amber:#a86500;--line:#cdd2be}
+html[data-mode="light"] .v-lab .top{background:#14231b;color:#f3f1e7}html[data-mode="light"] .v-lab .buy{background:#f2b544;color:#14231b}
+html[data-mode="light"] .v-lab .btn{color:#fff}
+html[data-mode="light"] .v-lab .ev{background:#14231b;color:#f3f1e7}html[data-mode="light"] .v-lab .ev dl div{border-color:#33473a}html[data-mode="light"] .v-lab .preb{color:#b9c4b4}
+html[data-mode="light"] .v-lab .mic-art{filter:brightness(.45) saturate(1.7)}
+@media(max-width:899px){html[data-mode="light"] .v-lab .hero::after{background:linear-gradient(rgba(243,241,231,0) 30%,rgba(243,241,231,.88) 68%,var(--bg))}}
+
+/* ---------- interactive: one moving idea per look */
+@media(prefers-reduced-motion:no-preference){
+/* Seven: the photo breathes, the seven colours draw in */
+.v-seven .hero .ph{overflow:hidden}.v-seven .hero .ph img{animation:breathe 16s ease-in-out infinite alternate}
+.v-seven .strips li{animation:grow .7s cubic-bezier(.2,.7,.2,1) backwards;transform-origin:0 50%}
+.v-seven .strips li:nth-child(2){animation-delay:.07s}.v-seven .strips li:nth-child(3){animation-delay:.14s}.v-seven .strips li:nth-child(4){animation-delay:.21s}.v-seven .strips li:nth-child(5){animation-delay:.28s}.v-seven .strips li:nth-child(6){animation-delay:.35s}.v-seven .strips li:nth-child(7){animation-delay:.42s}
+/* Market: the bee flies, the vegetables bob */
+.v-market .hero .c{animation:bob 6s ease-in-out infinite alternate}.v-market .hero .c2{animation-duration:7.5s;animation-delay:-2s}.v-market .hero .c3{animation-duration:8s;animation-delay:-4s}.v-market .hero .c4{animation-duration:6.5s;animation-delay:-1s}
+.v-market .b1{animation:fly 9s ease-in-out infinite}.v-market .b2{animation:fly 11s ease-in-out -3s infinite}.v-market .honey .bee{animation:hum 1.6s ease-in-out infinite alternate}
+/* Soil lab: the microbes are alive */
+.v-lab .mic-art circle{transform-box:fill-box;transform-origin:50% 50%;animation:cell 3.6s ease-in-out infinite alternate}
+.v-lab .mic-art circle:nth-child(3n){animation-duration:4.8s;animation-delay:-1.5s}.v-lab .mic-art circle:nth-child(3n+1){animation-duration:5.6s;animation-delay:-3s}
+.v-lab .mic-art>g,.v-lab .mic-art>path{animation:sway 7s ease-in-out infinite alternate}.v-lab .mic-art>g:nth-of-type(2n),.v-lab .mic-art>path:nth-of-type(2n){animation-duration:9s;animation-delay:-4s}
+}
+@keyframes breathe{from{scale:1}to{scale:1.07}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes bob{from{translate:0 -5px}to{translate:0 7px}}
+@keyframes fly{0%,100%{translate:0 0}25%{translate:-26px 14px}50%{translate:-8px -16px}75%{translate:22px 6px}}
+@keyframes hum{from{translate:0 -2px}to{translate:0 3px}}
+@keyframes cell{from{scale:.86;opacity:.55}to{scale:1.14;opacity:1}}
+@keyframes sway{from{translate:-3px 1px}to{translate:4px -2px}}

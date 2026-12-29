@@ -1,6 +1,13 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<!DOCTYPE html><html lang="en" data-dm="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Hung Yat Farm · Market</title><link rel="icon" href="../favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#141f5e">
-<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="market.css"></head><body class="v-market">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="market.css"><link rel="stylesheet" href="modes.css">
+<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),s={};try{s=JSON.parse(sessionStorage.getItem('hy')||'{}')}catch(e){}
+var em=q.get('mode')||s.mode,eo=q.get('motion')||s.motion,m=em||d.dataset.dm,o=eo||'1';d.dataset.mode=m;d.dataset.motion=o;d.classList.add('js');
+try{sessionStorage.setItem('hy',JSON.stringify({mode:em,motion:eo}))}catch(e){}
+function qs(a,b){var p=[];if(a)p.push('mode='+a);if(b)p.push('motion='+b);return p.length?'?'+p.join('&'):''}
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.opt a').forEach(function(a){var k=a.dataset.k,v=a.dataset.v;a.href=k=='mode'?qs(v,eo):qs(em,v);if((k=='mode'?m:o)==v)a.classList.add('on')});
+document.querySelectorAll('.sw a,.top .lang,.top .brand').forEach(function(a){a.href=a.getAttribute('href').split('?')[0]+qs(em,eo)})})})();</script></head><body class="v-market">
+<nav class="opt" aria-label="Display options"><a data-k="mode" data-v="light" href="?mode=light">Light</a><a data-k="mode" data-v="dark" href="?mode=dark">Dark</a><i></i><a data-k="motion" data-v="0" href="?motion=0">Standard</a><a data-k="motion" data-v="1" href="?motion=1">Interactive</a></nav>
 <header class="top"><a class="brand" href="market-en.html"><img src="../assets/seal.svg" alt="" width="40" height="40"><span>Hung Yat Farm</span></a><nav><a class="lang" href="market.html">中文</a><a class="buy" href="../shop/index.html">Shop</a></nav></header>
 <main><section class="hero"><img class="c c1" src="../assets/cut-swiss-chard.webp" alt="" width="640" height="640"><img class="c c2" src="../assets/cut-sweetcorn.webp" alt="" width="640" height="640"><img class="c c3" src="../assets/cut-edible-flowers.webp" alt="" width="640" height="640"><img class="c c4" src="../assets/cut-eggplant.webp" alt="" width="640" height="640"><svg class="bee b1" viewBox="0 0 120 90" aria-hidden="true"><g stroke="#141f5e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
 <path d="M52 36C30 4 8 10 14 28c5 14 26 14 40 12z" fill="#fff"/><path d="M62 34C62 2 92 -2 96 16c3 16-14 24-30 24z" fill="#fff"/>

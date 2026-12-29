@@ -67,6 +67,6 @@ footer{background:var(--navy);color:#fff}.fin{font:400 2rem/1.35 Gar,TCSerif,ser
 
 /* hero: farm photo, with the seven colours as a thin line under it */
 .hero .ph img{width:100%;height:46svh;min-height:17rem;object-fit:cover;object-position:66% 62%}
-.strips{height:.625rem;min-height:0}.strips li{animation:none;padding:0}
+.strips{height:.625rem;min-height:0}.strips li{padding:0}
 @media(min-width:900px){.hero .ph img{height:60svh}.strips{height:.75rem}}
 .honey .mo{width:2.25rem;height:2.25rem;margin-bottom:.75rem;color:var(--navy)}
