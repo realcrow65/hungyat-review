@@ -66,6 +66,6 @@ footer{background:var(--navy);color:#fff}.fin{font:400 2rem/1.35 Gar,TCSerif,ser
 @media(prefers-reduced-motion:no-preference){.js .key.in .mk{transition-delay:calc(var(--i)*60ms)}}
 
 /* hero: farm photo, with the seven colours as a thin line under it */
-.hero .ph img{width:100%;height:46svh;min-height:17rem;object-fit:cover;object-position:50% 60%}
+.hero .ph img{width:100%;height:46svh;min-height:17rem;object-fit:cover;object-position:62% 50%}
 .strips{height:.625rem;min-height:0}.strips li{animation:none;padding:0}
 @media(min-width:900px){.hero .ph img{height:60svh}.strips{height:.75rem}}
