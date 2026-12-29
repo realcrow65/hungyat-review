@@ -54,3 +54,6 @@ html[data-mode="light"] .v-lab .mic-art{filter:brightness(.45) saturate(1.7)}
 @keyframes hum{from{translate:0 -2px}to{translate:0 3px}}
 @keyframes cell{from{scale:.86;opacity:.55}to{scale:1.14;opacity:1}}
 @keyframes sway{from{translate:-3px 1px}to{translate:4px -2px}}
+
+/* seal: inverted (light tile, dark characters) wherever the header is dark */
+html[data-mode="dark"] :is(.v-seven,.v-booklet,.v-market) .brand img,html[data-mode="light"] .v-lab .brand img{filter:invert(1);box-shadow:none}
