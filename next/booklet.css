@@ -48,3 +48,8 @@ body{font-variant-numeric:lining-nums}
 @media(min-width:900px){.hero .ln{width:calc(var(--w)*.42)}}
 @media(prefers-reduced-motion:no-preference){.hero .ln{animation:swim var(--d) ease-in-out calc(var(--s)*-1s) infinite alternate}}
 @keyframes swim{from{translate:-9px 2px}to{translate:10px -3px}}
+/* fish photos: large enough to stand beside the drawings */
+.ponds img{width:88%;margin:.25rem auto 0}
+@media(min-width:900px){.ponds img{width:100%;margin-top:1rem}}
+.ponds img{aspect-ratio:16/9;object-fit:cover;width:100%;margin:.5rem 0 .25rem}
+@media(min-width:900px){.ponds img{margin-top:1rem}}

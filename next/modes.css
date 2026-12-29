@@ -31,7 +31,7 @@ html[data-mode="light"] .v-lab .top{background:#14231b;color:#f3f1e7}html[data-m
 html[data-mode="light"] .v-lab .btn{color:#fff}
 html[data-mode="light"] .v-lab .ev{background:#14231b;color:#f3f1e7}html[data-mode="light"] .v-lab .ev dl div{border-color:#33473a}html[data-mode="light"] .v-lab .preb{color:#b9c4b4}
 html[data-mode="light"] .v-lab .mic-art{filter:brightness(.45) saturate(1.7)}
-@media(max-width:899px){html[data-mode="light"] .v-lab .hero::after{background:linear-gradient(rgba(243,241,231,0) 30%,rgba(243,241,231,.88) 68%,var(--bg))}}
+@media(max-width:899px){html[data-mode="light"] .v-lab .hero::after{background:linear-gradient(rgba(243,241,231,0) 22%,rgba(243,241,231,.93) 56%,var(--bg) 92%)}}
 
 /* ---------- interactive: one moving idea per look */
 @media(prefers-reduced-motion:no-preference){
@@ -57,3 +57,7 @@ html[data-mode="light"] .v-lab .mic-art{filter:brightness(.45) saturate(1.7)}
 
 /* seal: inverted (light tile, dark characters) wherever the header is dark */
 html[data-mode="dark"] :is(.v-seven,.v-booklet,.v-market) .brand img,html[data-mode="light"] .v-lab .brand img{filter:invert(1);box-shadow:none}
+
+/* dark: keep the fish on a light plate so the dark species stay readable */
+html[data-mode="dark"] .v-seven .ponds li a{background:#f1ede4;color:#141f5e}html[data-mode="dark"] .v-seven .ponds li i{color:#141f5e}
+html[data-mode="dark"] .v-booklet .ponds img{background:#e9e3d3;border-radius:2px}
