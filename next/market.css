@@ -42,3 +42,4 @@ h2{text-wrap:balance}.ev h2{font-size:2.25rem}.ponds img{margin:-2.5rem 0 -3rem}
 @media(min-width:900px){.ev h2{font-size:3.5rem}.ponds img{margin:-1rem 0 -1.5rem}}
 .brand img{border-radius:9px;box-shadow:0 0 0 2px var(--cream)}
 .honey{background:var(--corn);position:relative}.honey figure img{border-radius:1.75rem}.honey b{font-weight:700}.honey .bee{position:static;display:block;width:4rem;margin-bottom:.5rem;transform:rotate(-8deg)}.honey li a{border-color:var(--navy)!important}
+@media(min-width:900px){.box h2{max-width:none}}
