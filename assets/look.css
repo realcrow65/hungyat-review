@@ -1,0 +1,66 @@
+/* Look options for review. Nothing here applies unless html[data-look] is set. */
+@font-face{font-family:LkSerif;src:url(look-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:LkBlack;src:url(look-black.woff2) format("woff2");font-display:swap}
+@font-face{font-family:LkKai;src:url(look-kai.woff2) format("woff2");font-display:swap}
+@font-face{font-family:LkItaliana;src:url(look-italiana.woff2) format("woff2");font-display:swap;unicode-range:U+41-5A,U+61-7A,U+26}
+@font-face{font-family:LkCormorant;src:url(look-cormorant.woff2) format("woff2");font-display:swap;unicode-range:U+41-5A,U+61-7A,U+26}
+@font-face{font-family:LkGeist;src:url(look-geist.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+20-7E}
+.lk-bar{display:flex;gap:.25rem;overflow-x:auto;padding:.375rem .75rem;background:#fff;border-bottom:1px solid #ddd;scrollbar-width:none;font:500 .875rem/1.4 system-ui}
+.lk-bar a{flex:none;padding:.625rem .75rem;border-radius:.25rem;color:#333}.lk-bar a[aria-current]{background:#222;color:#fff}
+@media(min-width:768px){.lk-bar{justify-content:center}}
+
+html[data-look]{
+ --color-primary:var(--l-main);--color-primary-container:var(--l-main);--color-surface:var(--l-bg);--color-background:var(--l-bg);--color-surface-bright:var(--l-bg);
+ --color-surface-container-low:var(--l-bg2);--color-surface-container:var(--l-bg2);--color-surface-container-high:var(--l-chip);--color-surface-container-highest:var(--l-chip);
+ --color-on-surface:var(--l-ink);--color-on-surface-variant:var(--l-soft);--color-outline:var(--l-line2);--color-outline-variant:var(--l-line);
+ --color-tertiary-fixed:var(--l-acc);--color-on-tertiary-fixed:var(--l-onacc);--color-tertiary:var(--l-onacc);--color-primary-fixed:var(--l-pale);--color-secondary-fixed:var(--l-pale);
+ background:var(--l-bg)}
+[data-look] :is(h1,h2,h3,.font-headline,.sp-hook-lg,.sp-deal strong,.sp-box-sum){font-family:var(--l-head);font-weight:var(--l-hw,600);letter-spacing:var(--l-ls,0)}
+[data-look] .btn-primary{background:var(--l-main)}
+[data-look] :is(.sp-chip,.sp-select,.sp-swap,.sp-search,.sp-add,.sp-step,.sp-wa,.btn-primary,.btn-strategic,.sp-boxlink,.harvest-pill,.sp-topre){border-radius:var(--l-r)}
+[data-look] :is(.sp-pic,.sp-deal,.sp-preform,.sp-prod-del,main img){border-radius:var(--l-ri)}
+
+/* 1 Blue & Rose: the seafood booklet's cobalt and cream, with the pink of the rainbow tilapia */
+[data-look="1"]{--l-main:#1e3e96;--l-main2:#31509f;--l-ink:#1b2a5c;--l-soft:#4a5580;--l-acc:#f2b3b5;--l-onacc:#1e3e96;--l-accp:#fae3df;--l-line:#c9c9d3;--l-line2:#6d77a0;--l-chip:#e6e0d2;--l-pale:#dbe2f3;--l-onmain:#dfe5f6;--l-bg:#f4eee2;--l-bg2:#f4eee2;--l-head:LkItaliana,LkSerif,serif;--l-hw:400;--l-r:0;--l-ri:0}
+[data-look="1"] .sp-shop main>section:first-child{background:#1e3e96}[data-look="1"] .sp-shop main>section:first-child :is(h1,p){color:#f7f1e6}[data-look="1"] .sp-shop main>section:first-child .btn-primary{background:#f2b3b5;color:#1e3e96}[data-look="1"] .sp-shop main>section:first-child .sp-heroalt{color:#f2b3b5}
+[data-look="1"] .sp-pre{background:#f2b3b5;color:#1e3e96}[data-look="1"] .sp-pre :is(h2+p,.sp-pre-cap,.sp-strong,.sp-small){color:#1e3e96}[data-look="1"] .sp-pre .sp-chip{background:#fae3df;color:#1e3e96}[data-look="1"] .sp-pre .sp-chip[aria-pressed=true]{background:#1e3e96;color:#fff}[data-look="1"] .sp-deal{background:#1e3e96;color:#fff}[data-look="1"] .sp-pre .sp-add:not(.sp-topre){background:#1e3e96;color:#fff}[data-look="1"] .sp-pre :focus-visible{outline-color:#1e3e96!important}
+[data-look="1"] .sp-delivery{background:#dbe2f3;color:#1e3e96}[data-look="1"] .sp-delivery .sp-chip:not([aria-pressed=true]){background:#f4eee2}
+[data-look="1"] .sp-grid .product-row{border-top:2px solid #1e3e96;padding-top:.75rem}
+
+/* 2 Honey: the honey leaflet. Big photographs, warm ivory, brush-like headings, one honey yellow */
+[data-look="2"]{--l-main:#2a211a;--l-main2:#4a3c30;--l-ink:#2a211a;--l-soft:#5e5146;--l-acc:#f0b437;--l-onacc:#2a211a;--l-accp:#fbe8bd;--l-line:#d6cbbd;--l-line2:#8a7b6c;--l-chip:#e9dfd1;--l-pale:#dfe6c6;--l-onmain:#efe5d6;--l-bg:#f6f0e7;--l-bg2:#f6f0e7;--l-head:LkCormorant,LkKai,serif;--l-hw:600;--l-r:0;--l-ri:0}
+[data-look="2"]:lang(zh-Hans){--l-head:LkCormorant,LkKai,LkSerif,serif}
+[data-look="2"] .sp-shop main>section:first-child>div{position:relative;display:flex;align-items:flex-end;max-width:none;padding:0;min-height:min(78svh,44rem)}
+[data-look="2"] .sp-shop main>section:first-child>div>div:last-child{position:absolute;inset:0}[data-look="2"] .sp-shop main>section:first-child img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}[data-look="2"] .sp-shop main>section:first-child>div>div:last-child::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,18,8,.88) 0%,rgba(28,18,8,.72) 38%,rgba(28,18,8,0) 78%)}
+[data-look="2"] .sp-shop main>section:first-child>div>div:first-child{position:relative;z-index:1;padding:1.5rem;max-width:44rem}[data-look="2"] .sp-shop main>section:first-child :is(h1,p,.sp-heroalt){color:#fbf5ea}[data-look="2"] .sp-shop main>section:first-child .btn-primary{background:#f0b437;color:#2a211a}
+[data-look="2"] .sp-pre{background:#f0b437;color:#2a211a}[data-look="2"] .sp-pre :is(h2+p,.sp-pre-cap,.sp-strong,.sp-small){color:#2a211a}[data-look="2"] .sp-pre .sp-chip{background:#f9d88a;color:#2a211a}[data-look="2"] .sp-pre .sp-chip[aria-pressed=true]{background:#2a211a;color:#fff}[data-look="2"] .sp-deal{background:#2a211a;color:#fff}[data-look="2"] .sp-pre .sp-add:not(.sp-topre){background:#2a211a;color:#fff}[data-look="2"] .sp-pre :focus-visible{outline-color:#2a211a!important}
+[data-look="2"] .sp-delivery{background:#e9dfd1;color:#2a211a}[data-look="2"] .sp-delivery .sp-chip:not([aria-pressed=true]){background:#f6f0e7}[data-look="2"] .sp-pic{aspect-ratio:4/5}
+
+/* 3 Sunny Day: ReGen Lab. Blue is water, yellow is land, red marks a lab result */
+[data-look="3"]{--l-main:#17407c;--l-main2:#1d5ba6;--l-ink:#17203a;--l-soft:#4e5872;--l-acc:#ffce3b;--l-onacc:#17203a;--l-accp:#fff1c2;--l-line:#ddd8c8;--l-line2:#7a8196;--l-chip:#ece7d8;--l-pale:#d5ebfa;--l-onmain:#e0effb;--l-bg:#fcfaf3;--l-bg2:#fcfaf3;--l-head:LkGeist,LkBlack,sans-serif;--l-hw:800;--l-ls:-.01em;--l-r:.375rem;--l-ri:.5rem}
+[data-look="3"] .sp-shop main>section:first-child{background:linear-gradient(180deg,#4faeea 0%,#a9d8f3 45%,#ffe08a 100%)}[data-look="3"] .sp-shop main>section:first-child p{color:#17203a}
+[data-look="3"] .sp-pre{background:#ffce3b;color:#17203a}[data-look="3"] .sp-pre :is(h2+p,.sp-pre-cap,.sp-strong,.sp-small){color:#17203a}[data-look="3"] .sp-pre .sp-chip{background:#ffe59a;color:#17203a}[data-look="3"] .sp-pre .sp-chip[aria-pressed=true]{background:#17407c;color:#fff}[data-look="3"] .sp-deal{background:#17407c;color:#fff}[data-look="3"] .sp-pre .sp-add:not(.sp-topre){background:#17407c;color:#fff}[data-look="3"] .sp-pre :focus-visible{outline-color:#17407c!important}
+[data-look="3"] .sp-delivery{background:#a9d8f3;color:#17203a}[data-look="3"] .sp-delivery .sp-chip:not([aria-pressed=true]){background:#d9eefa}[data-look="3"] .sp-lab{background:#a62b21;color:#fff}
+[data-look="3"] .sp-grid .product-row{background:#fff1c2;border-radius:.5rem;padding:.625rem}[data-look="3"] .sp-grid .product-row[data-kind=water]{background:#d5ebfa}
+
+/* 4 Crop Colours: every product carries the colour of its own crop, as on the Pantone vegetable cards */
+[data-look="4"]{--l-main:#1f4d2b;--l-main2:#2f6a3c;--l-ink:#1d241c;--l-soft:#4b5248;--l-acc:#f6c445;--l-onacc:#2a2208;--l-accp:#fdeebf;--l-line:#d8d6ca;--l-line2:#7c8073;--l-chip:#ebe9de;--l-pale:#d9e8b8;--l-onmain:#e7f1d8;--l-bg:#fffdf6;--l-bg2:#fffdf6;--l-head:LkGeist,LkBlack,sans-serif;--l-hw:800;--l-ls:-.01em;--l-r:.25rem;--l-ri:0}
+[data-look="4"] .sp-shop main>section:first-child{background:#d63a26}[data-look="4"] .sp-shop main>section:first-child :is(h1,p,.sp-heroalt){color:#fff}[data-look="4"] .sp-shop main>section:first-child .btn-primary{background:#f6c445;color:#2a2208}
+[data-look="4"] .sp-delivery{background:#f08a2c;color:#2a1604}[data-look="4"] .sp-delivery .sp-chip:not([aria-pressed=true]){background:#fbd3a6}
+[data-look="4"] .sp-grid{gap:.75rem}[data-look="4"] .sp-grid .product-row{--c:#cfe08f;background:var(--c);padding:0 0 .75rem}[data-look="4"] .sp-grid .product-row>:not(.sp-pic){margin-inline:.75rem}[data-look="4"] .product-row[data-kind=red]{--c:#f7b3a4}[data-look="4"] .product-row[data-kind=gold]{--c:#fbd06a}[data-look="4"] .product-row[data-kind=honey]{--c:#f5b95a}[data-look="4"] .product-row[data-kind=water]{--c:#a9d3e6}[data-look="4"] .product-row[data-kind=plum]{--c:#d3b9e6}
+[data-look="4"] .sp-grid :is(.sp-topre,.sp-add){background:#1d241c;color:#fff}[data-look="4"] .sp-grid .sp-step{background:#fffdf6}[data-look="4"] .sp-grid :is(.sp-info,.sp-when dt,.sp-price span,.sp-price small,.product-row a span){color:#1d241c}[data-look="4"] .sp-grid :is(.is-in,.is-pre) dd{color:#1d241c}
+
+/* 5 Wet Market: Hong Kong price cards and shopfront red */
+[data-look="5"]{--l-main:#b3201b;--l-main2:#c9443a;--l-ink:#2b1a14;--l-soft:#634b40;--l-acc:#ffd84a;--l-onacc:#2b1a14;--l-accp:#fff0b3;--l-line:#e0cdb9;--l-line2:#94796a;--l-chip:#f3e2cc;--l-pale:#cfe6da;--l-onmain:#ffe9dc;--l-bg:#fff7ea;--l-bg2:#fff7ea;--l-head:LkKai,LkSerif,serif;--l-hw:700;--l-r:0;--l-ri:0}
+[data-look="5"] .sp-shop main>section:first-child{background:#fff7ea}[data-look="5"] .sp-shop main>section:first-child h1{color:#b3201b;font-size:clamp(2rem,6vw,4.25rem)!important}[data-look="5"] .sp-shop main>section:first-child img{border:3px solid #b3201b}
+[data-look="5"] .sp-delivery{background:#0f6b57;color:#fff}[data-look="5"] .sp-delivery .sp-chip:not([aria-pressed=true]){background:#cfe6da;color:#0b4a3c}[data-look="5"] .sp-delivery .sp-chip[aria-pressed=true]{background:#ffd84a;color:#2b1a14}
+[data-look="5"] .sp-grid .product-row{border:2px solid #b3201b;background:#fff;padding:0 0 .75rem}[data-look="5"] .sp-grid .product-row>:not(.sp-pic){margin-inline:.75rem}[data-look="5"] .sp-price strong{color:#b3201b;font-size:1.5rem;font-family:LkGeist,sans-serif;font-weight:800}
+[data-look="5"] .sp-when .is-out dd{color:#634b40}
+
+html[data-look] body>div[style]{background:var(--l-main)!important}
+[data-look] .product-row a.font-headline span{font-family:var(--font-body);letter-spacing:0}
+/* product pages in look 4 take the crop's own colour behind the photo */
+[data-look="4"][data-kind=water]{--k:#a9d3e6}[data-look="4"][data-kind=red]{--k:#f7b3a4}[data-look="4"][data-kind=gold]{--k:#fbd06a}[data-look="4"][data-kind=honey]{--k:#f5b95a}[data-look="4"][data-kind=plum]{--k:#d3b9e6}[data-look="4"][data-kind=leaf]{--k:#cfe08f}
+[data-look="4"] body:not(.sp-shop) main>section:first-child{background:linear-gradient(var(--k,transparent) 0 22rem,transparent 22rem)}[data-look="1"] body:not(.sp-shop) main>section:first-child{background:linear-gradient(#f2b3b5 0 16rem,transparent 16rem)}[data-look="3"] body:not(.sp-shop) main>section:first-child{background:linear-gradient(#a9d8f3 0 16rem,transparent 16rem)}
+[data-look="3"][data-kind=red] body:not(.sp-shop) main>section:first-child,[data-look="3"][data-kind=leaf] body:not(.sp-shop) main>section:first-child,[data-look="3"][data-kind=gold] body:not(.sp-shop) main>section:first-child,[data-look="3"][data-kind=honey] body:not(.sp-shop) main>section:first-child,[data-look="3"][data-kind=plum] body:not(.sp-shop) main>section:first-child{background:linear-gradient(#ffe08a 0 16rem,transparent 16rem)}
+[data-kind=""] body main>section:first-child{background:none!important}

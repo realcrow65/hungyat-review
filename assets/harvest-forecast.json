@@ -1,0 +1,126 @@
+{
+ "source": "HYF_2026_2027_Farm Produce.xlsx and HY winter 2026-27 forecast v.3.pdf, from Tiffana, received 28 Dec 2026",
+ "note": "Planned weekly harvest for the whole farm, before any customer's order is taken out. kg, except sweetcorn in cobs. Weeks: days 1-7, 8-14, 15-21, 22 to month end (assumed).",
+ "received": "2026-12-28",
+ "months": [
+  "2026-12",
+  "2027-01"
+ ],
+ "weekly": {
+  "cherry-tomatoes": {
+   "2026-12": [
+    10,
+    20,
+    25,
+    45
+   ],
+   "2027-01": [
+    50,
+    60,
+    60,
+    60
+   ]
+  },
+  "salad-lettuce": {
+   "2026-12": [
+    80,
+    80,
+    80,
+    220
+   ],
+   "2027-01": [
+    200,
+    220,
+    220,
+    220
+   ]
+  },
+  "beetroot": {
+   "2026-12": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "2027-01": [
+    90,
+    130,
+    130,
+    130
+   ]
+  },
+  "sweetcorn": {
+   "2026-12": [
+    200,
+    200,
+    200,
+    200
+   ],
+   "2027-01": [
+    200,
+    200,
+    200,
+    200
+   ]
+  },
+  "cauliflower": {
+   "2026-12": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "2027-01": [
+    30,
+    30,
+    30,
+    30
+   ]
+  }
+ },
+ "noQuantity": [
+  "celery",
+  "onions",
+  "cucumber",
+  "eggplant",
+  "swiss-chard",
+  "cabbage",
+  "kale",
+  "heirloom-tomatoes"
+ ],
+ "varietyOut": {
+  "cherry-tomatoes": {
+   "2026-12": [
+    "Black Cherry"
+   ]
+  }
+ },
+ "demo": {
+  "note": "SAMPLE NUMBERS, not from the farm. Set on to false once the farm gives real online stock.",
+  "on": true,
+  "onlineShare": 0.1,
+  "packSize": {
+   "cherry-tomatoes": 0.3,
+   "salad-lettuce": 0.25,
+   "beetroot": 0.5,
+   "sweetcorn": 1,
+   "cauliflower": 1.25,
+   "heirloom-tomatoes": 0.5,
+   "celery": 0.5,
+   "onions": 0.5,
+   "cucumber": 0.5,
+   "swiss-chard": 0.3,
+   "cabbage": 1.25,
+   "kale": 0.25
+  },
+  "weeklyKg": {
+   "heirloom-tomatoes": 5,
+   "celery": 5,
+   "onions": 5,
+   "cucumber": 5,
+   "swiss-chard": 3,
+   "cabbage": 10,
+   "kale": 3
+  }
+ }
+}

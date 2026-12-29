@@ -1,0 +1,668 @@
+{
+ "note": "SAMPLE TERMS for the farm to confirm: delivery days, cut-off, fees, minimum, refund window and payment methods are Claude's assumptions, not the farm's. whatsapp: put the farm's order number here, digits only, for example 852XXXXXXXX; empty lets the shopper pick the contact. standIns: AI-made photos, replace with farm photos before launch. soldOut: crops shown as sold out until soldOutUntil. Set on Larry's word on 28 Dec 2026, for Tiffana to confirm. Honey is left on sale. months: harvest months per product.",
+ "deliveryWeekdays": [
+  2,
+  4,
+  6
+ ],
+ "cutoffDaysBefore": 2,
+ "cutoffHour": 18,
+ "homeFee": 60,
+ "sfFee": 35,
+ "freeFrom": 400,
+ "minimum": 200,
+ "refundHours": 24,
+ "boxSizes": [
+  6,
+  8,
+  10
+ ],
+ "boxOrder": [
+  "cherry-tomatoes",
+  "salad-lettuce",
+  "sweetcorn",
+  "kale",
+  "cucumber",
+  "celery",
+  "swiss-chard",
+  "heirloom-tomatoes",
+  "onions",
+  "cabbage"
+ ],
+ "labTested": [
+  "butternut-squash",
+  "bitter-melon"
+ ],
+ "photos": {
+  "heirloom-tomatoes": "about-heirloom-tomatoes.vbrIdckR_ZdBNk1",
+  "cherry-tomatoes": "wegen-cherry-tomato-truss.DiXkxYHR_mwbP7",
+  "salad-lettuce": "wegen-lettuce-beds.DghI3iTr_ZPNIBU",
+  "cauliflower": "farm-cauliflower.jpg",
+  "broccoli": "broccoli-box.DaYKQZAr_ZzmvRa",
+  "kale": "kale-rows.C29fstJo_10H4uq",
+  "beetroot": "beetroot-crate.DoEAHAgg_Z29rHR7",
+  "radish": "radish-crate.CPZv2dO3_Z2oh8uW",
+  "fennel": "fennel-bed.D401Ok3c_9saWd",
+  "fruit-honey": "hive-frame-bees.CCWGy4m4_ZCf6Vt",
+  "winter-honey": "hive-frame-bees.CCWGy4m4_ZCf6Vt",
+  "honeycomb": "honeycomb-frame.BeSi-yNj_1F6pdF",
+  "red-claw-crayfish": "crayfish-red-claw.Cw10H_QB_Z2dvQuy"
+ },
+ "tiles": {
+  "cabbage": [
+   "椰菜",
+   "#dfe9c9"
+  ],
+  "choy-sum": [
+   "菜心",
+   "#cfe0ad"
+  ],
+  "swiss-chard": [
+   "彩虹甜菜",
+   "#f1d0cf"
+  ],
+  "carrots": [
+   "甘筍",
+   "#f6d3ab"
+  ],
+  "celery": [
+   "西芹",
+   "#dbe8bb"
+  ],
+  "onions": [
+   "洋蔥",
+   "#eed9b8"
+  ],
+  "sweetcorn": [
+   "粟米",
+   "#f7e29a"
+  ],
+  "butternut-squash": [
+   "南瓜",
+   "#f2cf9b"
+  ],
+  "zucchini": [
+   "翠玉瓜",
+   "#cddfb0"
+  ],
+  "cucumber": [
+   "青瓜",
+   "#c9dfbd"
+  ],
+  "herbs": [
+   "香草",
+   "#cfe3c4"
+  ],
+  "eggplant": [
+   "茄子",
+   "#d9cbe2"
+  ],
+  "bitter-melon": [
+   "苦瓜",
+   "#d3e4b4"
+  ],
+  "mini-winter-melon": [
+   "冬瓜",
+   "#d3e2d0"
+  ],
+  "okra": [
+   "秋葵",
+   "#d0e0b8"
+  ],
+  "roselle": [
+   "洛神花",
+   "#ecc3c6"
+  ],
+  "edible-flowers": [
+   "食用花",
+   "#f1d3df"
+  ],
+  "watermelon": [
+   "西瓜",
+   "#f3c6bf"
+  ],
+  "cantaloupe": [
+   "蜜瓜",
+   "#f7dcae"
+  ],
+  "lychee": [
+   "荔枝",
+   "#f2c8c4"
+  ],
+  "longan": [
+   "龍眼",
+   "#ead7ae"
+  ],
+  "fermented-honey": [
+   "蜜",
+   "#f3cd7d"
+  ],
+  "rainbow-tilapia": [
+   "鯛",
+   "#cfdfe4"
+  ],
+  "jade-perch": [
+   "寶石魚",
+   "#c7dcd8"
+  ]
+ },
+ "alias": {
+  "cherry-tomatoes": "tomato 番茄 蕃茄",
+  "heirloom-tomatoes": "tomato 番茄 蕃茄",
+  "eggplant": "aubergine brinjal 矮瓜",
+  "beetroot": "beet 甜菜根",
+  "sweetcorn": "corn 玉米",
+  "salad-lettuce": "salad greens 沙律菜",
+  "carrots": "紅蘿蔔 胡蘿蔔",
+  "zucchini": "courgette 意大利青瓜",
+  "swiss-chard": "chard 莙達菜 君達菜",
+  "rainbow-tilapia": "fish 魚",
+  "jade-perch": "fish 魚",
+  "red-claw-crayfish": "小龍蝦 shrimp"
+ },
+ "tips": {
+  "heirloom-tomatoes": [
+   "Keep on the counter, stem side down. Chilling dulls the taste.",
+   "Slice thick, salt, wait ten minutes, then add oil.",
+   "放喺枱面，蒂向下。唔好放雪櫃，味道會淡咗。",
+   "切厚片，落鹽，等十分鐘，再落橄欖油。"
+  ],
+  "cherry-tomatoes": [
+   "Keep on the counter and eat the ripest first.",
+   "Scramble with eggs, or roast whole until they burst.",
+   "放喺枱面，邊粒最熟食邊粒先。",
+   "番茄炒蛋。或者成粒焗到爆皮。"
+  ],
+  "salad-lettuce": [
+   "Wrap in a dry paper towel, bag it, and keep it in the fridge drawer.",
+   "Eat raw, or blanch for 20 seconds with oyster sauce.",
+   "用乾廚房紙包住，入袋，放雪櫃蔬果格。",
+   "生食得。灼廿秒，落蠔油，都得。"
+  ],
+  "cauliflower": [
+   "Keep whole in the fridge, unwashed.",
+   "Dry-fry with cured pork, or roast in thick slices.",
+   "唔使洗，成個放雪櫃。",
+   "乾煸炒臘肉。或者切厚片去焗。"
+  ],
+  "cabbage": [
+   "Keeps for weeks in the fridge if left whole.",
+   "Tear by hand and stir-fry hot and fast with garlic.",
+   "成個放雪櫃，可以擺幾個禮拜。",
+   "用手撕，落蒜頭，大火快炒。"
+  ],
+  "swiss-chard": [
+   "Stand the stems in a little water, or bag and chill.",
+   "Cook the stems first, then add the leaves.",
+   "條莖浸少少水，或者入袋放雪櫃。",
+   "先炒莖，後落葉。"
+  ],
+  "kale": [
+   "Bag it dry and chill.",
+   "Rub with oil and salt for salad, or add to soup.",
+   "保持乾身，入袋放雪櫃。",
+   "落油落鹽，用手搓軟，就可以做沙律。落湯都得。"
+  ],
+  "beetroot": [
+   "Cut off the leaves, then chill the roots. Cook the leaves first.",
+   "Boil whole in the skin, then peel. Good in pork rib soup.",
+   "切咗啲葉先，個頭放雪櫃。啲葉要食先。",
+   "連皮成個煲熟先剝皮。煲排骨湯都啱。"
+  ],
+  "sweetcorn": [
+   "Eat soon. Sweetness drops every day after picking.",
+   "Steam in the husk for eight minutes.",
+   "快啲食。摘咗之後，甜味會慢慢減少。",
+   "連衣蒸八分鐘。"
+  ],
+  "celery": [
+   "Wrap in foil and chill to keep it crisp.",
+   "Stir-fry with beef, or use the leaves in stock.",
+   "用錫紙包住放雪櫃，可以保持爽脆。",
+   "炒牛肉。啲葉留返熬湯。"
+  ],
+  "onions": [
+   "Keep somewhere dry with air around them, away from potatoes.",
+   "Cook slowly for sweetness, or slice thin and rinse for salad.",
+   "放喺乾爽通風嘅地方，唔好同薯仔擺埋一齊。",
+   "慢火炒到出甜味。或者切薄片過水，撈沙律。"
+  ],
+  "cucumber": [
+   "Keep in the warmer part of the fridge and eat within a few days.",
+   "Smash, salt, then dress with garlic and vinegar.",
+   "放雪櫃冇咁凍嗰格，幾日內食晒。",
+   "拍碎，落鹽，加蒜頭同醋。"
+  ],
+  "eggplant": [
+   "Keep cool, not cold, and use within a few days.",
+   "Salt before frying so it soaks up less oil.",
+   "放陰涼位，幾日內用。",
+   "煎之前落少少鹽，冇咁索油。"
+  ],
+  "carrots": [
+   "Remove the tops and chill in a bag.",
+   "Add to soup, or roast whole.",
+   "切咗啲葉，入袋放雪櫃。",
+   "煲湯，或者成條焗。"
+  ],
+  "broccoli": [
+   "Chill unwashed and use within a few days.",
+   "Blanch, then stir-fry with garlic. Use the stem too.",
+   "唔使洗住，放雪櫃，幾日內食。",
+   "灼完用蒜頭炒。條莖食得㗎，唔好掉。"
+  ],
+  "winter-honey": [
+   "Keep at room temperature. Crystals are normal.",
+   "Stir into warm, not boiling, water.",
+   "放室溫就得。結晶係正常現象。",
+   "用暖水沖，唔好用滾水。"
+  ],
+  "fruit-honey": [
+   "Keep at room temperature. Crystals are normal.",
+   "Stir into warm, not boiling, water.",
+   "放室溫就得。結晶係正常現象。",
+   "用暖水沖，唔好用滾水。"
+  ]
+ },
+ "whatsapp": "",
+ "replyHours": 24,
+ "sfFreeFrom": 250,
+ "window": "2 to 6 pm",
+ "windowZh": "下午2至6時",
+ "standIns": [
+  "bitter-melon",
+  "butternut-squash",
+  "cabbage",
+  "cantaloupe",
+  "carrots",
+  "celery",
+  "choy-sum",
+  "cucumber",
+  "edible-flowers",
+  "eggplant",
+  "fermented-honey",
+  "herbs",
+  "longan",
+  "lychee",
+  "mini-winter-melon",
+  "okra",
+  "onions",
+  "roselle",
+  "sweetcorn",
+  "swiss-chard",
+  "watermelon",
+  "zucchini"
+ ],
+ "soldOut": [
+  "heirloom-tomatoes",
+  "cherry-tomatoes",
+  "salad-lettuce",
+  "cabbage",
+  "broccoli",
+  "choy-sum",
+  "swiss-chard",
+  "kale",
+  "radish",
+  "carrots",
+  "fennel",
+  "celery",
+  "onions",
+  "sweetcorn",
+  "zucchini",
+  "cucumber",
+  "herbs",
+  "bitter-melon",
+  "roselle",
+  "edible-flowers",
+  "red-claw-crayfish",
+  "rainbow-tilapia",
+  "jade-perch"
+ ],
+ "months": {
+  "heirloom-tomatoes": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   12
+  ],
+  "cherry-tomatoes": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "salad-lettuce": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "cauliflower": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "cabbage": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "broccoli": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "choy-sum": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "swiss-chard": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "kale": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "beetroot": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "radish": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "carrots": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   12
+  ],
+  "fennel": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "celery": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "onions": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   12
+  ],
+  "sweetcorn": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "butternut-squash": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "zucchini": [
+   1,
+   2,
+   12
+  ],
+  "cucumber": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   12
+  ],
+  "herbs": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "eggplant": [
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "bitter-melon": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "mini-winter-melon": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "okra": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "roselle": [
+   10,
+   11,
+   12
+  ],
+  "edible-flowers": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   10,
+   11,
+   12
+  ],
+  "watermelon": [
+   6,
+   7,
+   8
+  ],
+  "cantaloupe": [
+   7,
+   8
+  ],
+  "lychee": [
+   6,
+   7
+  ],
+  "longan": [
+   7,
+   8
+  ],
+  "fruit-honey": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "winter-honey": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "fermented-honey": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "honeycomb": [
+   6,
+   7,
+   8
+  ],
+  "red-claw-crayfish": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "rainbow-tilapia": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "jade-perch": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "soldOutUntil": "2026-12-31",
+ "season": {
+  "note": "SAMPLE OFFER for the farm to confirm: discounts, box counts and payment by month.",
+  "plans": {
+   "week": {
+    "boxes": 12,
+    "off": 10
+   },
+   "fortnight": {
+    "boxes": 6,
+    "off": 5
+   }
+  },
+  "prices": {
+   "6-week": 2210,
+   "6-fortnight": 1165,
+   "8-week": 3075,
+   "8-fortnight": 1620,
+   "10-week": 4860,
+   "10-fortnight": 2565
+  }
+ }
+}

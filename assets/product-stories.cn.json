@@ -1,0 +1,1694 @@
+{
+"note": "Item shape: [Chinese, English, 1 if the farm must confirm]. food = published figure or general fact about the species, never a result for our own produce.",
+"items": {
+"cherry-tomatoes": {
+"hook": [
+"藤上成熟，下单后采摘",
+"Ripened on the vine"
+],
+"why": [
+[
+"下单后才采摘，不提早采收青果",
+"Picked after you order, so nothing is harvested green"
+],
+[
+"红、金、近黑色混装，一盒多种风味",
+"Red, gold and near black: several flavours in one pack"
+],
+[
+"酒店及餐厅厨房选用",
+"Used in hotel and restaurant kitchens"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": [
+"碳足迹比传统种植低 16%（RESET Carbon，2025 年 7 月）。岭南大学 30 日田间试验：以菠萝废料制成的酵素，使番茄叶斑病的病斑面积减少 74.6%",
+"Carbon footprint 16% lower than conventional (RESET Carbon, July 2025). In a 30-day Lingnan University field trial, an enzyme made from pineapple waste cut the area of tomato leaf spot disease by 74.6%"
+],
+"food": null
+},
+"heirloom-tomatoes": {
+"hook": [
+"传统品种，六种风味",
+"Six old varieties"
+],
+"why": [
+[
+"日本黑番茄、绿斑马等品种，市面少见",
+"Japanese Black Trifele, Green Zebra and more, rarely seen in supermarkets"
+],
+[
+"不同颜色，酸甜比例各异",
+"Each colour has its own balance of sweet and sour"
+],
+[
+"厚切撒盐，即可成菜",
+"Sliced thick with salt, it is a dish by itself"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"salad-lettuce": {
+"hook": [
+"与酒店厨房同一批",
+"The same leaves hotel kitchens buy"
+],
+"why": [
+[
+"绿叶及红叶，共五个品种",
+"Green and red, five varieties"
+],
+[
+"网室种植，以物理方式防虫",
+"Grown in a net house, which keeps insects off"
+],
+[
+"可生食、白灼或涮火锅",
+"Good raw, blanched or in hotpot"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": [
+"碳足迹比传统种植低 51%（RESET Carbon，2025 年 7 月）",
+"Carbon footprint 51% lower than conventional (RESET Carbon, July 2025)"
+],
+"food": null
+},
+"cauliflower": {
+"hook": [
+"紫、橙、白，天然本色",
+"Purple, orange and white by nature"
+],
+"why": [
+[
+"颜色源自品种，并非染色",
+"The colour comes from the variety, not dye"
+],
+[
+"整个出售，外叶亦可食用",
+"Sold whole, and the outer leaves are edible"
+],
+[
+"烘烤最能保留色泽",
+"Roasting keeps the colour best"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": [
+"花椰菜一般含维他命 C",
+"Cauliflower generally contains vitamin C"
+]
+},
+"cabbage": {
+"hook": [
+"清甜爽脆",
+"Sweet and crisp"
+],
+"why": [
+[
+"绿色品种叶薄味甜",
+"The green one has thin, sweet leaves"
+],
+[
+"深红品种宜做沙拉或腌渍",
+"The red one suits salads and pickles"
+],
+[
+"冷藏可存放数周",
+"Keeps for weeks in the fridge"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"broccoli": {
+"hook": [
+"仅于凉爽季节供应",
+"Only in the cool months"
+],
+"why": [
+[
+"西兰花及芥蓝，两种口感",
+"Broccoli and gai lan, two textures"
+],
+[
+"茎部去皮后同样可口",
+"Peel the stem and eat that too"
+],
+[
+"当季采收",
+"Cut in season"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": [
+"西兰花一般含维他命 C 同叶酸",
+"Broccoli generally contains vitamin C and folate"
+]
+},
+"choy-sum": {
+"hook": [
+"含增城迟菜心",
+"Includes Zengcheng late choy sum"
+],
+"why": [
+[
+"迟菜心株大茎粗，天气寒冷方有产出",
+"The late variety is large and thick-stemmed, and needs cold weather"
+],
+[
+"本地种植，无需长途运输",
+"Grown in Yuen Long, not trucked across the border"
+],
+[
+"清炒最能突出原味",
+"Best in a simple stir-fry"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"swiss-chard": {
+"hook": [
+"粉红、金黄、红色茎部",
+"Pink, gold and red stems"
+],
+"why": [
+[
+"茎脆叶嫩，一棵两种口感",
+"Two textures in one plant: crisp stem, soft leaf"
+],
+[
+"市面较为少见",
+"Hard to find in supermarkets"
+],
+[
+"烹调方式与菠菜相近",
+"Cooks much like spinach"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"kale": {
+"hook": [
+"深绿及红色卷叶",
+"Curly, dark green and red"
+],
+"why": [
+[
+"以橄榄油和盐揉软即成沙拉",
+"Rub with oil and salt for a salad"
+],
+[
+"久煮不烂，适合入汤",
+"Holds its shape in soup"
+],
+[
+"可烤制成脆片",
+"Bakes into crisps"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": [
+"羽衣甘蓝一般含维他命 C、K 同叶酸",
+"Kale generally contains vitamins C and K, and folate"
+]
+},
+"beetroot": {
+"hook": [
+"糖果纹、金黄、深红",
+"Candy-striped, gold and deep red"
+],
+"why": [
+[
+"糖果纹品种切面呈环状花纹",
+"Cut the candy-striped one for pink rings"
+],
+[
+"金黄品种味道温和，不易染色",
+"The golden one is milder and does not stain"
+],
+[
+"连叶出售，叶可清炒",
+"Comes with leaves you can stir-fry",
+1
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"radish": {
+"hook": [
+"小圆萝卜及白萝卜",
+"Small round radish and daikon"
+],
+"why": [
+[
+"小圆萝卜宜生食，爽脆微辣",
+"Eat the small ones raw: crisp and lightly hot"
+],
+[
+"白萝卜宜煲汤或炖牛腩",
+"The large one is for soups and stews"
+],
+[
+"整根皆可入馔",
+"Use the whole root"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"carrots": {
+"hook": [
+"白、紫、黄、橙四色",
+"White, purple, yellow and orange"
+],
+"why": [
+[
+"连叶采收，新鲜度一目了然",
+"Harvested with the tops on, so you can see how fresh they are"
+],
+[
+"整根烘烤，甜味更突出",
+"Roast whole to bring out the sweetness"
+],
+[
+"亦适合煲汤",
+"Good for soup too"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": [
+"橙色胡萝卜一般含胡萝卜素",
+"Orange carrots generally contain beta-carotene"
+]
+},
+"fennel": {
+"hook": [
+"球茎、茎、叶皆可食用",
+"Bulb, stem and fronds"
+],
+"why": [
+[
+"带有清雅的茴香甜味",
+"A gentle aniseed sweetness"
+],
+[
+"可切薄片生食，或慢火烘烤",
+"Shave it raw or roast it slowly"
+],
+[
+"与鱼类搭配尤佳",
+"A natural partner for fish"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"celery": {
+"hook": [
+"凉爽季节，口感爽脆",
+"Crisp, from the cool season"
+],
+"why": [
+[
+"连叶采收，叶可熬制高汤",
+"Comes with leaves for stock"
+],
+[
+"适合炒牛肉或包饺子",
+"For beef stir-fries and dumplings"
+],
+[
+"妥善包裹冷藏，可保持爽脆",
+"Wrap it well and it stays crisp"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"onions": {
+"hook": [
+"黄洋葱及红洋葱",
+"Yellow and red"
+],
+"why": [
+[
+"黄洋葱慢火煸炒，甜味渐浓",
+"Cook the yellow slowly for sweetness"
+],
+[
+"红洋葱切薄片，宜拌沙拉",
+"Slice the red thinly for salads"
+],
+[
+"耐储存，家中常备",
+"Keeps well"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"sweetcorn": {
+"hook": [
+"采摘后宜尽快食用",
+"Best soon after picking"
+],
+"why": [
+[
+"超甜品种，带皮蒸煮即可",
+"A super-sweet variety: steam it in the husk"
+],
+[
+"农场直送，减少中间环节",
+"Straight from the farm, so fewer days in between"
+],
+[
+"适合全家享用",
+"An easy one for children"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"butternut-squash": {
+"hook": [
+"经 SGS 检测 502 项农药残留",
+"SGS tested for 502 pesticides"
+],
+"why": [
+[
+"结果全部未检出，附报告编号",
+"None detected, and the report is listed"
+],
+[
+"口感粉糯香甜，煲汤无需加糖",
+"Smooth and sweet, no sugar needed in soup"
+],
+[
+"体型小巧，一餐正好",
+"Small enough for one meal"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": [
+"SGS 香港，2025 年 9 月：502 项农药残留，全部未检出（此作物抽样）",
+"SGS Hong Kong, September 2025: 502 pesticide residues, none detected in the sample of this crop"
+],
+"food": [
+"南瓜一般含胡萝卜素",
+"Squash generally contains beta-carotene"
+]
+},
+"bitter-melon": {
+"hook": [
+"连续两年送 SGS 检测",
+"Tested by SGS two years running"
+],
+"why": [
+[
+"502 项农药残留，全部未检出",
+"502 pesticide residues, none detected"
+],
+[
+"白苦瓜及冲绳苦瓜，香港市面少见",
+"White and Okinawan varieties, hard to find in Hong Kong"
+],
+[
+"白苦瓜苦味较轻，可生食",
+"The white one is milder and can be eaten raw",
+1
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": [
+"SGS 香港：2024 年 8 月 488 项、2025 年 9 月 502 项，全部未检出（苦瓜抽样）",
+"SGS Hong Kong: 488 residues in August 2024 and 502 in September 2025, none detected in bitter melon samples"
+],
+"food": null
+},
+"zucchini": {
+"hook": [
+"冬季采收的深绿西葫芦",
+"Dark green, from the winter crop"
+],
+"why": [
+[
+"皮薄，无需去皮",
+"Thin skin, no peeling"
+],
+[
+"煎、炒、烤均易熟",
+"Quick to fry or roast"
+],
+[
+"刨成细丝可代替面条",
+"Shred it in place of noodles"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"cucumber": {
+"hook": [
+"适合生食的黄瓜",
+"A cucumber for eating raw"
+],
+"why": [
+[
+"口感爽脆，无需去皮",
+"Crisp, no peeling"
+],
+[
+"不使用农药，生食更安心",
+"No chemical pesticides, which matters most when you eat it raw"
+],
+[
+"拍碎后以蒜和醋凉拌",
+"Smash it with garlic and vinegar"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"herbs": {
+"hook": [
+"罗勒、茴香叶、香菜",
+"Basil, fennel fronds, coriander"
+],
+"why": [
+[
+"少量即可提味",
+"A little goes a long way"
+],
+[
+"现采现送，香气饱满",
+"Cut fresh, while the scent is strong"
+],
+[
+"适合自制青酱",
+"Make your own pesto"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"eggplant": {
+"hook": [
+"白茄子及紫长茄",
+"White and long purple"
+],
+"why": [
+[
+"白茄子肉质更为细滑",
+"The white one is creamier"
+],
+[
+"紫长茄宜鱼香或蒜蓉清蒸",
+"The long purple suits steaming with garlic"
+],
+[
+"皮薄，无需去皮",
+"Thin skin, no peeling"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"mini-winter-melon": {
+"hook": [
+"一锅汤的分量",
+"The right size for one pot of soup"
+],
+"why": [
+[
+"体型小巧，不会剩余",
+"Small, so no half left over"
+],
+[
+"可整个炖盅",
+"Steam it whole as a soup bowl"
+],
+[
+"味道清淡，老少皆宜",
+"Mild, for all ages"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"okra": {
+"hook": [
+"仅于温暖季节供应",
+"Only in the warm months"
+],
+"why": [
+[
+"趁嫩采摘，口感不老",
+"Picked young, before it turns stringy"
+],
+[
+"白灼后冷食，蘸酱油即可",
+"Blanch, chill and dip in soy sauce"
+],
+[
+"煎至微焦，黏液较少",
+"Char it for less stickiness"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"roselle": {
+"hook": [
+"红、白两色",
+"Red and white"
+],
+"why": [
+[
+"可泡饮，或制作果酱",
+"For a tart drink or jam"
+],
+[
+"秋季供应鲜品，其余时间为干品",
+"Fresh in autumn, dried after that"
+],
+[
+"白色品种较为少见",
+"The white one is rare"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"edible-flowers": {
+"hook": [
+"专为食用而种植",
+"Grown to be eaten"
+],
+"why": [
+[
+"约十种花，视当周采收而定",
+"Around ten kinds, depending on the week"
+],
+[
+"不使用农药，可直接入馔",
+"No chemical pesticides, so they can go straight on the plate"
+],
+[
+"适合点缀蛋糕、沙拉及饮品",
+"For cakes, salads and drinks"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+]
+],
+"test": null,
+"food": null
+},
+"watermelon": {
+"hook": [
+"小型西瓜，红瓤及黄瓤",
+"Small, red or yellow inside"
+],
+"why": [
+[
+"一餐可食完，不占冰箱空间",
+"One sitting, no fridge full of leftovers"
+],
+[
+"仅于夏季供应",
+"Summer only"
+],
+[
+"田间成熟后采收",
+"Left in the field until ripe"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"cantaloupe": {
+"hook": [
+"Sugar Cube，小巧甜美",
+"Sugar Cube: small and very sweet"
+],
+"why": [
+[
+"一个适合两人享用",
+"One melon for two people"
+],
+[
+"仅于七、八月供应",
+"July and August only"
+],
+[
+"香气散发时即可食用",
+"Ready when you can smell it"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"lychee": {
+"hook": [
+"农场自有荔枝树",
+"From our own trees"
+],
+"why": [
+[
+"一年一季，六至七月采收",
+"One harvest a year, June and July"
+],
+[
+"本地水果，无需长途运输",
+"Local fruit, not shipped in"
+],
+[
+"同一批荔枝花亦为果蜜蜜源",
+"The same blossom feeds our bees for fruit honey"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"longan": {
+"hook": [
+"农场自有龙眼树",
+"From our own trees"
+],
+"why": [
+[
+"一年一季，七至八月采收",
+"One harvest a year, July and August"
+],
+[
+"可鲜食，亦可自行晒干",
+"Eat fresh or dry your own"
+],
+[
+"龙眼花亦为果蜜蜜源",
+"Its blossom also goes into our fruit honey"
+]
+],
+"out": [
+[
+"任何农药，包括有机农药",
+"Any pesticide, including organic ones"
+],
+[
+"化学肥料",
+"Chemical fertilizers"
+]
+],
+"in": [
+[
+"农场自制发酵酵素",
+"Fermented enzyme made on the farm"
+],
+[
+"原料：鱼内脏、咖啡渣、芒果皮等餐前厨余",
+"Made from fish trimmings, coffee grounds, mango peel and other food scraps that never reached a table"
+],
+[
+"开花期与结果期分别调配",
+"Mixed differently for flowering and for fruiting"
+]
+],
+"test": null,
+"food": null
+},
+"fruit-honey": {
+"hook": [
+"荔枝与龙眼花香",
+"Lychee and longan blossom"
+],
+"why": [
+[
+"由香港原生中华蜜蜂酿制，共 20 箱",
+"Made by Hong Kong's native bee, from 20 hives"
+],
+[
+"与餐厅选购的为同一款",
+"The one restaurants buy from us"
+],
+[
+"宜搭配奶酪、酸奶或吐司",
+"With cheese, yoghurt or toast"
+]
+],
+"out": [
+[
+"加热",
+"Heating"
+],
+[
+"喂糖",
+"Sugar feeding"
+],
+[
+"添加物",
+"Additives"
+]
+],
+"in": [
+[
+"香港原生中华蜜蜂",
+"Hong Kong's native honey bee"
+],
+[
+"人手割盖、摇蜜",
+"Uncapped and spun by hand"
+],
+[
+"轻度过滤",
+"A light filter"
+]
+],
+"test": null,
+"food": null
+},
+"winter-honey": {
+"hook": [
+"源自香港冬季花源",
+"Hong Kong's winter-flowering trees"
+],
+"why": [
+[
+"每年仅于凉爽季节采收",
+"Harvested only in the cool months"
+],
+[
+"天然结晶，属生蜂蜜正常现象",
+"It crystallises, as raw honey does"
+],
+[
+"宜以温水冲饮，避免沸水",
+"Stir into warm water, not boiling"
+]
+],
+"out": [
+[
+"加热",
+"Heating"
+],
+[
+"喂糖",
+"Sugar feeding"
+],
+[
+"添加物",
+"Additives"
+]
+],
+"in": [
+[
+"香港原生中华蜜蜂",
+"Hong Kong's native honey bee"
+],
+[
+"人手割盖、摇蜜",
+"Uncapped and spun by hand"
+],
+[
+"轻度过滤",
+"A light filter"
+]
+],
+"test": null,
+"food": null
+},
+"fermented-honey": {
+"hook": [
+"陈放一年方可上市",
+"Aged for a full year"
+],
+"why": [
+[
+"自家蜂蜜，天然发酵",
+"Our own honey, naturally fermented"
+],
+[
+"酸度较高，层次较丰富",
+"Sharper, with more layers",
+1
+],
+[
+"每批产量有限",
+"Small batches"
+]
+],
+"out": [
+[
+"加热",
+"Heating"
+],
+[
+"喂糖",
+"Sugar feeding"
+],
+[
+"添加物",
+"Additives"
+]
+],
+"in": [
+[
+"香港原生中华蜜蜂",
+"Hong Kong's native honey bee"
+],
+[
+"一年时间",
+"One year of time"
+]
+],
+"test": null,
+"food": null
+},
+"honeycomb": {
+"hook": [
+"整块蜂巢，直接切取",
+"Cut straight from the frame"
+],
+"why": [
+[
+"蜂蜡可一同食用",
+"You can eat the wax too"
+],
+[
+"全程不经机器处理",
+"No machines involved"
+],
+[
+"奶酪拼盘的点睛之选",
+"A centrepiece for a cheese board"
+]
+],
+"out": [
+[
+"加热",
+"Heating"
+],
+[
+"喂糖",
+"Sugar feeding"
+],
+[
+"添加物",
+"Additives"
+]
+],
+"in": [
+[
+"香港原生中华蜜蜂",
+"Hong Kong's native honey bee"
+],
+[
+"人手切割",
+"Cut by hand"
+]
+],
+"test": null,
+"food": null
+},
+"rainbow-tilapia": {
+"hook": [
+"农场代表鱼种",
+"The farm's signature fish"
+],
+"why": [
+[
+"肉质洁白细嫩，最宜清蒸",
+"White, tender flesh, best steamed"
+],
+[
+"整条出售，鱼头鱼骨可煮汤",
+"Sold whole: use the head and bones for soup"
+],
+[
+"元朗养殖，无需长途运输",
+"Raised in Yuen Long, not shipped in"
+]
+],
+"out": [
+[
+"抗生素",
+"Antibiotics"
+],
+[
+"生长激素",
+"Growth hormones"
+],
+[
+"驱虫药",
+"Parasite treatments"
+]
+],
+"in": [
+[
+"饲料加入发酵蔬果",
+"Fermented fruit and vegetables in the feed"
+],
+[
+"以自制生物制剂调理水质",
+"Farm-made bio-agents to look after the water"
+]
+],
+"test": null,
+"food": [
+"美国 FDA 把此鱼种列为低汞的“最佳选择”。中国内地研究录得每 100 克约有 18.5 克蛋白质、1.9 克脂肪",
+"The US FDA lists this species as a low-mercury \"Best Choice\". A mainland study found about 18.5 g protein and 1.9 g fat per 100 g"
+]
+},
+"jade-perch": {
+"hook": [
+"原产澳洲，元朗养殖",
+"An Australian fish, raised in Yuen Long"
+],
+"why": [
+[
+"肉厚细滑，油脂较丰富",
+"Thick, smooth and richer in fat"
+],
+[
+"香港市场较为少见",
+"Rarely seen in Hong Kong markets"
+],
+[
+"宜清蒸或香煎",
+"Steam it or pan-fry it"
+]
+],
+"out": [
+[
+"抗生素",
+"Antibiotics"
+],
+[
+"生长激素",
+"Growth hormones"
+],
+[
+"驱虫药",
+"Parasite treatments"
+]
+],
+"in": [
+[
+"饲料加入发酵蔬果",
+"Fermented fruit and vegetables in the feed"
+],
+[
+"以自制生物制剂调理水质",
+"Farm-made bio-agents to look after the water"
+]
+],
+"test": null,
+"food": [
+"中国内地研究曾测试此鱼种：每 100 克约有 18 至 20 克蛋白质、7 至 9 克脂肪",
+"Mainland studies of this species found about 18 to 20 g protein and 7 to 9 g fat per 100 g"
+]
+},
+"red-claw-crayfish": {
+"hook": [
+"蓝色外壳，熟后转橙红",
+"Blue shell that turns orange-red"
+],
+"why": [
+[
+"螯上红斑为其特征",
+"Look for the red patch on the claw"
+],
+[
+"淡水养殖，口感近似海龙虾",
+"A lobster-like bite from fresh water"
+],
+[
+"虾壳可熬制汤底",
+"Keep the shells for stock"
+]
+],
+"out": [
+[
+"抗生素",
+"Antibiotics"
+],
+[
+"生长激素",
+"Growth hormones"
+],
+[
+"驱虫药",
+"Parasite treatments"
+]
+],
+"in": [
+[
+"经酵素浸泡的黄豆",
+"Soybeans soaked in farm-made enzyme"
+],
+[
+"蔬菜",
+"Vegetables"
+],
+[
+"以自制生物制剂调理水质",
+"Farm-made bio-agents to look after the water"
+]
+],
+"test": null,
+"food": [
+"中国内地研究曾测试此淡水龙虾品种：每 100 克约有 18 至 20 克蛋白质，脂肪少于 1 克",
+"A mainland study of this species found about 18 to 20 g protein and under 1 g fat per 100 g"
+]
+}
+}
+}
