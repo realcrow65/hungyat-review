@@ -108,3 +108,12 @@ html[data-tone="blend"]:lang(en) body{font-variant-numeric:lining-nums}
 /* English: the seal is Chinese only, so the name always sits beside it */
 html:lang(en) .hy-name{display:block}@media(max-width:559px){html:lang(en) .hy-name{font-size:1.125rem}html:lang(en) .hy-name small{display:none}html:lang(en) .hy-seal{width:2.25rem;height:2.25rem}html:lang(en) header>nav>a.hy-logo{gap:.5rem}}
 @media(max-width:479px){html[data-tone="blend"]:lang(en) header>nav>div:last-child>a.btn-strategic{display:none}}
+
+.h-pick{position:relative;z-index:70;background:#141f5e;color:#fff;padding:1.25rem 1rem;text-align:center}
+.h-pick h2{font-size:1.25rem;line-height:1.4;margin:0 0 1rem;color:#fff}
+.h-pick ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.75rem;max-width:60rem}
+.h-pick a{display:block;background:#fff;color:#141f5e;border-radius:.75rem;overflow:hidden;padding-bottom:.6rem;line-height:1.4}
+.h-pick img{display:block;width:100%;height:auto;margin-bottom:.5rem}
+.h-pick b{display:block}.h-pick span{display:block;font-size:.875rem;text-decoration:underline}
+.h-pick p{font-size:.875rem;margin:1rem 0 0}
+@media(min-width:800px){.h-pick ul{grid-template-columns:repeat(4,1fr);gap:1.25rem}}

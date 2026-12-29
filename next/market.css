@@ -1,0 +1,43 @@
+:root{--navy:#141f5e;--pink:#ff6fae;--corn:#ffcf33;--leaf:#1f6b45;--cream:#fff4dc}
+body{background:var(--navy);color:var(--navy);font-family:Brico,TCSans,system-ui,sans-serif;font-size:1.0625rem}
+h1,h2,.price,.big b,.nd,dt,.box ol li::before{font-family:Anton,TCSans,sans-serif;font-weight:400;text-transform:uppercase}
+html:lang(zh-Hant) :is(h1,h2,.nd){font-family:TCSans,sans-serif;font-weight:900}
+h2{font-size:clamp(2.75rem,12vw,5rem);line-height:1.02;text-align:center}html:lang(zh-Hant) h2{font-size:clamp(2.25rem,10.5vw,4.5rem);line-height:1.18}
+.script{font:400 2rem/1.25 Brush,Kai,cursive;text-align:center}
+.top{background:var(--navy);color:var(--cream)}.brand span{font-weight:900;font-size:1.125rem}.buy{background:var(--pink);color:var(--navy);padding:0 1.25rem;border-radius:99px;font-weight:700}
+.btn{background:var(--corn);color:var(--navy);border:3px solid var(--navy);border-radius:99px;font-weight:700;box-shadow:0 0 0 0 var(--navy)}
+.wave{display:block;width:100%;height:28px;margin:-27px 0 -1px;position:relative;z-index:2}
+.hero{position:relative;background:var(--navy);color:var(--cream);text-align:center;padding:9.5rem 1.25rem 11rem;overflow:hidden}
+.hero h1{position:relative;z-index:1;font-size:clamp(4.5rem,27vw,11rem);line-height:1.04}html:lang(en) .hero h1{font-size:clamp(3.25rem,17.5vw,10rem);line-height:1.02}
+.hero .script{color:var(--pink);transform:rotate(-3deg);position:relative;z-index:1;margin-top:.5rem}.hero .lead{max-width:26rem;margin:1.25rem auto 1.5rem;position:relative;z-index:1}
+.hero .btn{border-color:var(--corn);position:relative;z-index:1}.sold{font-size:.9375rem;color:var(--corn);margin-top:1rem;position:relative;z-index:1}
+.c{position:absolute;width:46vw;max-width:22rem;height:auto;filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+.c1{left:-13vw;top:-1.5rem;transform:rotate(14deg)}.c2{right:-13vw;top:.5rem;transform:rotate(-8deg);width:40vw}.c3{left:-9vw;bottom:-.5rem;width:44vw}.c4{right:-12vw;bottom:-1rem;transform:rotate(-12deg)}
+.bee{position:absolute;width:5rem;height:auto}.b1{left:52%;top:5.5rem;transform:rotate(-10deg)}.b2{right:.75rem;top:1.25rem;transform:rotate(14deg)}
+.season{background:var(--cream);padding:3.5rem 1rem 4.5rem}.season ul{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:2rem auto 0;max-width:64rem}
+.season li a{display:flex;flex-direction:column;align-items:center;height:100%;padding:.5rem .75rem 1.125rem;border-radius:1.75rem;background:var(--c);text-align:center}
+.season li img{width:108%;max-width:108%;height:auto;margin:-.25rem 0 0}.season b{font-weight:900;font-size:1.25rem;line-height:1.3}.season span{font-size:.875rem;line-height:1.4;margin-top:.25rem}
+.season em{font-style:normal;font-size:.8125rem;font-weight:700;background:var(--navy);color:var(--cream);border-radius:99px;padding:.15rem .75rem;margin-top:.625rem}
+.ponds{background:var(--navy);color:var(--cream);padding:3.5rem 1.25rem 4.5rem}.ponds .script{color:var(--corn)}.ponds ul{max-width:64rem;margin:1.5rem auto 0;display:grid;gap:1rem}
+.ponds li a{display:block;background:#22307d;border-radius:1.75rem;padding:1rem 1.25rem 1.5rem}.ponds img{width:100%;margin:-1.75rem 0 -2.25rem}.ponds b{font-weight:900;font-size:1.5rem;display:block;color:var(--pink)}.ponds p{margin:.25rem 0}.ponds li span{font-size:.9375rem;color:var(--corn)}
+.box{position:relative;background:var(--pink);padding:3.5rem 1.25rem 4.5rem;text-align:center}.box-in{max-width:34rem;margin:0 auto}.box h2{max-width:20rem;margin:0 auto}
+.box-p{margin-top:.75rem;font-weight:700}.price{font-size:10rem;line-height:1.15;margin-top:.5rem}.price small{font-size:2.5rem}.each{font:400 1.75rem/1.2 Brush,Kai,cursive}
+.seas{background:var(--cream);border-radius:1.25rem;padding:1rem 1.25rem;margin-top:1.25rem;font-weight:700}
+.box ol{margin:1.25rem 0;text-align:left;counter-reset:s}.box ol li{counter-increment:s;display:flex;align-items:center;gap:.875rem;padding:.625rem 0;font-weight:700}
+.box ol li::before{content:counter(s);flex:none;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--navy);color:var(--corn);display:grid;place-items:center}
+.box .btn{background:var(--navy);color:var(--cream)}.fine{font-size:.8125rem;margin-top:1rem}
+.cycle{background:var(--leaf);color:var(--cream);padding:3.5rem 1.25rem 4.5rem;text-align:center}
+.photo{position:relative;max-width:30rem;margin:2rem auto 0;transform:rotate(-2deg)}.photo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.photo figcaption{position:absolute;right:0;bottom:.5rem;background:var(--corn);color:var(--navy);padding:.25rem 1.25rem;border-radius:99px;transform:rotate(-5deg)}
+.loop{max-width:34rem;margin:2rem auto 0;text-align:left}.loop li{display:flex;gap:1rem;padding:1rem 0;border-top:2px dashed rgba(255,244,220,.45);align-items:baseline}.loop b{flex:none;width:4.5rem;font:400 1.75rem/1.2 Brush,Kai,cursive;color:var(--corn)}
+.big{margin-top:1.5rem}.big b{display:block;font-size:8rem;line-height:1.1;color:var(--corn)}.cycle .sub{max-width:30rem;margin:1.25rem auto 0;font-size:.9375rem}
+.ev{background:var(--cream);padding:3.5rem 1.25rem;text-align:center}.ev h2{max-width:40rem;margin:0 auto}.nd{display:inline-block;background:var(--corn);padding:.25rem 1.5rem;font-size:3.25rem;margin-top:2rem;transform:rotate(-2deg);border-radius:.75rem}
+.ndp{max-width:30rem;margin:1rem auto 0}.ev dl{display:grid;gap:.75rem;max-width:40rem;margin:2rem auto 0}.ev dl div{background:var(--navy);color:var(--cream);border-radius:1.75rem;padding:1.5rem}dt{font-size:4rem;line-height:1.1;color:var(--pink)}.preb{max-width:32rem;margin:1.5rem auto 0}
+.buyers{background:var(--cream);color:var(--navy);border-top:3px dashed var(--navy)}.buyers h2{font-size:1.5rem}
+footer{background:var(--navy);color:var(--cream)}.fin{font:400 2.25rem/1.3 Brush,Kai,cursive;color:var(--pink);margin-bottom:1rem}
+@media(min-width:900px){.hero{padding:8rem 2rem 10rem}.c{width:24vw}.c1{left:-4vw;top:0}.c2{right:-3vw;width:21vw}.c3{left:0;bottom:-1rem;width:22vw}.c4{right:-2vw}
+.season ul{grid-template-columns:repeat(3,1fr);gap:1.25rem}.ponds ul{grid-template-columns:repeat(3,1fr)}.ev dl{grid-template-columns:1fr 1fr}.wave{height:44px;margin-top:-43px}}
+.season li img.round{width:88%;max-width:88%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:.25rem 0 .75rem}
+h2{text-wrap:balance}.ev h2{font-size:2.25rem}.ponds img{margin:-2.5rem 0 -3rem}.ponds li a{padding-top:1.5rem}
+@media(min-width:900px){.ev h2{font-size:3.5rem}.ponds img{margin:-1rem 0 -1.5rem}}
+.brand img{border-radius:9px;box-shadow:0 0 0 2px var(--cream)}
