@@ -42,3 +42,9 @@ footer{background:var(--blue);color:#eef}.fin{font:400 1.75rem/1.4 Gar,TCSerif,s
 .ponds ol li::before{content:counter(p);flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 .75rem/1 system-ui}
 .ponds img{margin-top:1.25rem}
 body{font-variant-numeric:lining-nums}
+
+/* shoal: many fish in the water, crayfish along the bottom */
+.hero .ln{width:var(--w)}
+@media(min-width:900px){.hero .ln{width:calc(var(--w)*.5)}}
+@media(prefers-reduced-motion:no-preference){.hero .ln{animation:swim var(--d) ease-in-out calc(var(--s)*-1s) infinite alternate}}
+@keyframes swim{from{translate:-5px 1px}to{translate:6px -2px}}
